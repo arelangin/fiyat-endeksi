@@ -13,3 +13,4 @@ methodology documented. Next: fill product URLs, first manual collection run.
 - Checked the first 6 days of automatic collection (22 to 27 Dec). The runs all completed, but the data was not usable: on Migros the old parser read the package size as the price (e.g. 1.0 for 1 kg çay), and on A101 no prices were found at all.
 - Rewrote price extraction: Migros now reads the price from the site's own product search data, matched to the exact product; other sites use structured data or the first ₺/TL price next to the product title. Prices without a currency mark are no longer accepted, and a bot-check page is recorded as blocked.
 - Moved the old file to data/prices_v1_broken.csv. Clean collection restarts from the next run.
+- First run with the new scraper: Migros 32/35 correct; A101 blocked by its bot check on GitHub's US servers (as expected). Added a second Migros lookup by product name for the 3 misses.

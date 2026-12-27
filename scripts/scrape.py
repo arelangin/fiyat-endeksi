@@ -36,21 +36,26 @@ def tr_number(s: str):
         return None
 
 
-def migros_price(page, url):
+def migros_price(page, url, name=""):
     """Migros: ask the site's own search endpoint (the same one its pages use)
     and pick the exact product by its URL slug. Returns TRY."""
     slug = url.rstrip("/").split("/")[-1]
     words = re.sub(r"-p-[0-9a-f]+$", "", slug).replace("-", " ")
-    data = page.evaluate(
-        """async (q) => {
-            const r = await fetch('/rest/search/screens/products?q=' + encodeURIComponent(q));
-            return await r.json();
-        }""", words)
-    for item in (data.get("data", {}).get("searchInfo", {}).get("storeProductInfos") or []):
-        if item.get("prettyName") == slug:
-            if item.get("status") != "IN_SALE":
-                return None, "not in sale"
-            return item["shownPrice"] / 100, ""
+    # try the slug words first, then the basket's product name (Turkish letters)
+    for q in [words, name]:
+        if not q:
+            continue
+        data = page.evaluate(
+            """async (q) => {
+                const r = await fetch('/rest/search/screens/products?q=' + encodeURIComponent(q));
+                return await r.json();
+            }""", q)
+        for item in (data.get("data", {}).get("searchInfo", {}).get("storeProductInfos") or []):
+            if item.get("prettyName") == slug:
+                if item.get("status") != "IN_SALE":
+                    return None, "not in sale"
+                return item["shownPrice"] / 100, ""
+        page.wait_for_timeout(1000)
     return None, "slug not in search results"
 
 
@@ -116,7 +121,7 @@ def main():
                                   wait_until="domcontentloaded")
                         page.wait_for_timeout(3000)
                         migros_home = True
-                    price, note = migros_price(page, r["url"])
+                    price, note = migros_price(page, r["url"], r["product_name"])
                 else:
                     migros_home = False
                     page.goto(r["url"], timeout=45000, wait_until="domcontentloaded")
