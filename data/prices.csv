@@ -259,3 +259,55 @@ date,retailer,product_id,category,product_name,price_try,ok,note
 2026-12-26,migros,tuvalet-kagidi-1,Household,Familia Plus Tuvalet Kağıdı,16.0,1,
 2026-12-26,a101,dis-macunu-1,Household,Oral-B Pro-3D White Diş Macunu,,0,price not found
 2026-12-26,migros,kagit-havlu-1,Household,Selpak Yağ Emici Havlu,8.0,1,
+2026-12-27,migros,ekmek-1,Bread & cereals,Sofra Ekmek (beyaz),20.0,1,
+2026-12-27,migros,ekmek-2,Bread & cereals,İhe Tam Buğday Ekmeği,400.0,1,
+2026-12-27,migros,makarna-1,Bread & cereals,Filiz Spagetti Makarna,500.0,1,
+2026-12-27,a101,makarna-2,Bread & cereals,Nuh'un Ankara Burgu Makarna,,0,price not found
+2026-12-27,migros,pirinc-1,Bread & cereals,Migros Baldo Pirinç,1.0,1,
+2026-12-27,a101,pirinc-2,Bread & cereals,Ovadan Osmancık Pirinç,,0,price not found
+2026-12-27,migros,bulgur-1,Bread & cereals,Duru Pilavlık Bulgur,1.0,1,
+2026-12-27,a101,un-1,Bread & cereals,Söke Gelenek Buğday Unu,,0,price not found
+2026-12-27,migros,sut-1,Dairy & eggs,Pınar Süt (tam yağlı UHT),1.0,1,
+2026-12-27,a101,sut-2,Dairy & eggs,Birşah Tam Yağlı Süt,,0,price not found
+2026-12-27,migros,yumurta-1,Dairy & eggs,Doğalım Yumurta (M),15.0,1,
+2026-12-27,a101,yumurta-2,Dairy & eggs,Gezen Tavuk Yumurtası (M),,0,price not found
+2026-12-27,migros,peynir-1,Dairy & eggs,İçim Tam Yağlı Beyaz Peynir,500.0,1,
+2026-12-27,migros,peynir-2,Dairy & eggs,Migros Ekstra Taze Kaşar,400.0,1,
+2026-12-27,a101,yogurt-1,Dairy & eggs,Birşah Tam Yağlı Yoğurt,,0,price not found
+2026-12-27,migros,tereyag-1,Dairy & eggs,Sütaş Geleneksel Tereyağı,250.0,1,
+2026-12-27,migros,tavuk-1,Meat & fish,Banvit Bütün Piliç,149.95,1,
+2026-12-27,migros,tavuk-2,Meat & fish,Banvit Piliç Bonfile (göğüs),1.0,1,
+2026-12-27,migros,kiyma-1,Meat & fish,Dana Kıymalık,1.0,1,
+2026-12-27,migros,balik-1,Meat & fish,Levrek 400/600,400.0,1,
+2026-12-27,a101,sucuk-1,Meat & fish,Baştacı Dana Kangal Sucuk,,0,price not found
+2026-12-27,migros,ayc-yagi-1,Oils & fats,Komili Ayçiçek Yağı,1.0,1,
+2026-12-27,a101,ayc-yagi-2,Oils & fats,Vera Ayçiçek Yağı,,0,price not found
+2026-12-27,migros,zeytinyagi-1,Oils & fats,Tariş Natürel Sızma Zeytinyağı,1.0,1,
+2026-12-27,a101,margarin-1,Oils & fats,Sana Klasik Margarin Paket,,0,price not found
+2026-12-27,migros,domates-1,Fruit & vegetables,Domates,3.0,1,
+2026-12-27,migros,sogan-1,Fruit & vegetables,Kuru Soğan,2.0,1,
+2026-12-27,migros,patates-1,Fruit & vegetables,Patates,1.0,1,
+2026-12-27,migros,elma-1,Fruit & vegetables,Elma Starking,73.5,1,
+2026-12-27,migros,muz-1,Fruit & vegetables,Muz (yerli),1.0,1,
+2026-12-27,a101,limon-1,Fruit & vegetables,Limon,,0,price not found
+2026-12-27,migros,salatalik-1,Fruit & vegetables,Hıyar (salatalık),136.5,1,
+2026-12-27,migros,biber-1,Fruit & vegetables,Sivri Biber,94.5,1,
+2026-12-27,migros,seker-1,Sugar & sweets,Migros Toz Şeker,1.0,1,
+2026-12-27,a101,seker-2,Sugar & sweets,Nar Toz Şeker,,0,price not found
+2026-12-27,migros,cikolata-1,Sugar & sweets,Milka Sütlü Tablet Çikolata,80.0,1,
+2026-12-27,migros,bal-1,Sugar & sweets,Balparmak Yayla Çiçek Balı,460.0,1,
+2026-12-27,a101,recel-1,Sugar & sweets,Bolmix Vişne Reçeli,,0,price not found
+2026-12-27,migros,cay-1,Beverages,Doğuş Siyah Çay,1.0,1,
+2026-12-27,a101,cay-2,Beverages,Çaykur Rize Turist Çayı,,0,price not found
+2026-12-27,migros,kahve-1,Beverages,Kurukahveci Mehmet Efendi Türk Kahvesi,100.0,1,
+2026-12-27,migros,kahve-2,Beverages,Nescafé Gold,100.0,1,
+2026-12-27,a101,su-1,Beverages,Su (pet),,0,price not found
+2026-12-27,migros,kola-1,Beverages,Coca-Cola,1.0,1,
+2026-12-27,migros,meyve-suyu-1,Beverages,Tamek %100 Portakal Suyu,100.0,1,
+2026-12-27,migros,deterjan-1,Household,Bingo Matik Toz Deterjan Renkliler,6.0,1,
+2026-12-27,a101,deterjan-2,Household,Fairy Sıvı Bulaşık Deterjanı,,0,price not found
+2026-12-27,migros,sampuan-1,Household,Elidor İpek Terapisi Şampuan,500.0,1,
+2026-12-27,a101,sabun-1,Household,Dalan Family Sıvı Sabun,,0,price not found
+2026-12-27,migros,tuvalet-kagidi-1,Household,Familia Plus Tuvalet Kağıdı,16.0,1,
+2026-12-27,a101,dis-macunu-1,Household,Oral-B Pro-3D White Diş Macunu,,0,price not found
+2026-12-27,migros,kagit-havlu-1,Household,Selpak Yağ Emici Havlu,8.0,1,
