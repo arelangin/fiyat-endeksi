@@ -311,3 +311,55 @@ date,retailer,product_id,category,product_name,price_try,ok,note
 2027-01-01,migros,tuvalet-kagidi-1,Household,Familia Plus Tuvalet Kağıdı,319.95,1,
 2027-01-01,migros,dis-macunu-1,Household,Colgate Üçlü Etki Diş Macunu,99.95,1,
 2027-01-01,migros,kagit-havlu-1,Household,Selpak Yağ Emici Havlu,249.95,1,
+2027-01-02,migros,ekmek-1,Bread & cereals,Sofra Ekmek (beyaz),,0,error: Error
+2027-01-02,migros,ekmek-2,Bread & cereals,İhe Tam Buğday Ekmeği,,0,error: Error
+2027-01-02,migros,makarna-1,Bread & cereals,Filiz Spagetti Makarna,,0,error: Error
+2027-01-02,migros,makarna-2,Bread & cereals,Migros Burgu Makarna,,0,error: Error
+2027-01-02,migros,pirinc-1,Bread & cereals,Migros Baldo Pirinç,,0,error: Error
+2027-01-02,migros,pirinc-2,Bread & cereals,Tat Osmancık Pirinç,,0,error: Error
+2027-01-02,migros,bulgur-1,Bread & cereals,Duru Pilavlık Bulgur,,0,error: Error
+2027-01-02,migros,un-1,Bread & cereals,Migros Un,,0,error: Error
+2027-01-02,migros,sut-1,Dairy & eggs,Pınar Süt (tam yağlı UHT),,0,error: Error
+2027-01-02,migros,sut-2,Dairy & eggs,Sek Süt,,0,error: Error
+2027-01-02,migros,yumurta-1,Dairy & eggs,Doğalım Yumurta (M),,0,error: Error
+2027-01-02,migros,yumurta-2,Dairy & eggs,Keskinoğlu Yumurta (L),,0,error: Error
+2027-01-02,migros,peynir-1,Dairy & eggs,İçim Tam Yağlı Beyaz Peynir,,0,error: Error
+2027-01-02,migros,peynir-2,Dairy & eggs,Migros Ekstra Taze Kaşar,,0,error: Error
+2027-01-02,migros,yogurt-1,Dairy & eggs,Migros Tam Yağlı Kaymaklı Yoğurt,,0,error: Error
+2027-01-02,migros,tereyag-1,Dairy & eggs,Sütaş Geleneksel Tereyağı,,0,error: Error
+2027-01-02,migros,tavuk-1,Meat & fish,Banvit Bütün Piliç,,0,error: Error
+2027-01-02,migros,tavuk-2,Meat & fish,Banvit Piliç Bonfile (göğüs),,0,error: Error
+2027-01-02,migros,kiyma-1,Meat & fish,Dana Kıymalık,,0,error: Error
+2027-01-02,migros,balik-1,Meat & fish,Levrek 400/600,,0,error: Error
+2027-01-02,migros,sucuk-1,Meat & fish,Başyazıcı Dana Kangal Sucuk,,0,error: Error
+2027-01-02,migros,ayc-yagi-1,Oils & fats,Komili Ayçiçek Yağı,,0,error: Error
+2027-01-02,migros,ayc-yagi-2,Oils & fats,Yudum Ayçiçek Yağı,,0,error: Error
+2027-01-02,migros,zeytinyagi-1,Oils & fats,Tariş Natürel Sızma Zeytinyağı,,0,error: Error
+2027-01-02,migros,margarin-1,Oils & fats,Bizim Paket Margarin,,0,error: Error
+2027-01-02,migros,domates-1,Fruit & vegetables,Domates,,0,error: Error
+2027-01-02,migros,sogan-1,Fruit & vegetables,Kuru Soğan,,0,error: Error
+2027-01-02,migros,patates-1,Fruit & vegetables,Patates,,0,error: Error
+2027-01-02,migros,elma-1,Fruit & vegetables,Elma Starking,,0,error: Error
+2027-01-02,migros,muz-1,Fruit & vegetables,Muz (yerli),,0,error: Error
+2027-01-02,migros,limon-1,Fruit & vegetables,Limon,,0,error: Error
+2027-01-02,migros,salatalik-1,Fruit & vegetables,Hıyar (salatalık),,0,error: Error
+2027-01-02,migros,biber-1,Fruit & vegetables,Sivri Biber,,0,error: Error
+2027-01-02,migros,seker-1,Sugar & sweets,Migros Toz Şeker,,0,error: Error
+2027-01-02,migros,seker-2,Sugar & sweets,Irmak Toz Şeker,,0,error: Error
+2027-01-02,migros,cikolata-1,Sugar & sweets,Milka Sütlü Tablet Çikolata,,0,error: Error
+2027-01-02,migros,bal-1,Sugar & sweets,Balparmak Yayla Çiçek Balı,,0,error: Error
+2027-01-02,migros,recel-1,Sugar & sweets,Tukaş Vişne Reçeli,,0,error: Error
+2027-01-02,migros,cay-1,Beverages,Doğuş Siyah Çay,,0,error: Error
+2027-01-02,migros,cay-2,Beverages,Efor Rize Siyah Çay,,0,error: Error
+2027-01-02,migros,kahve-1,Beverages,Kurukahveci Mehmet Efendi Türk Kahvesi,,0,error: Error
+2027-01-02,migros,kahve-2,Beverages,Nescafé Gold,,0,error: Error
+2027-01-02,migros,su-1,Beverages,Hamidiye Kaynak Suyu,,0,error: Error
+2027-01-02,migros,kola-1,Beverages,Coca-Cola,,0,error: Error
+2027-01-02,migros,meyve-suyu-1,Beverages,Tamek %100 Portakal Suyu,,0,error: Error
+2027-01-02,migros,deterjan-1,Household,Bingo Matik Toz Deterjan Renkliler,,0,error: Error
+2027-01-02,migros,deterjan-2,Household,Fairy Sıvı Bulaşık Deterjanı,,0,error: Error
+2027-01-02,migros,sampuan-1,Household,Elidor İpek Terapisi Şampuan,,0,error: Error
+2027-01-02,migros,sabun-1,Household,Duru Sıvı Sabun,,0,error: Error
+2027-01-02,migros,tuvalet-kagidi-1,Household,Familia Plus Tuvalet Kağıdı,,0,error: Error
+2027-01-02,migros,dis-macunu-1,Household,Colgate Üçlü Etki Diş Macunu,,0,error: Error
+2027-01-02,migros,kagit-havlu-1,Household,Selpak Yağ Emici Havlu,,0,error: Error
